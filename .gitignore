@@ -1,0 +1,13 @@
+# Build outputs (rebuilt by src/build.bat)
+Setup.exe
+payload.pak
+payload/bin/CutRite12.exe
+payload/bin/helperL.dll
+payload/bin/lic_v21.dll
+*.obj
+*.lib
+*.exp
+*.res
+*.pdb
+*.ilk
+src/setup/

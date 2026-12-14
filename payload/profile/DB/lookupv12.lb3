@@ -1,0 +1,7 @@
+VER,V12.01.1.0,1.02
+LKPHDR1,
+LKP1,BACKMAT,Standard back material,HARDBOARD-4MM,Back material lookup
+LKP1,TUDOR_TAPE,Edge material Tudor,WHITE-TAPE-22MM,Edging material used for Tudor furniture range
+LKP1,REGENCY_TAPE,Edge material Regency,ASH-TAPE-22MM,Edging material used for Regency furniture range
+LKP1,DOWEL8,Tool number 8mm dowel,31,Tool number used for dowel drill holes
+LKP1,CUSTCODE,Customer code,=LEFT(@CUSTNAME@,5),Customer code taken from the first 5 characters of the entry for variable @CUSTNAME@

@@ -1,0 +1,28 @@
+VER,V12.01.1.0,1.02
+DOORMATERIAL,0,1,Door Material,MFC18-ASH,1,0,"MFC18-ASH,MFC18-BEECH,MFC18-BLACK,MFC18-EBONY,MFC18-OAK,MFC18-RED,MFC18-TEAK,BLUE GLOSS 18MM,CHERRY GLOSS 18MM,GREEN GLOSS 18MM,IVORY GLOSS 18MM,RED GLOSS 18MM,WHITE GLOSS 18MM",What material is the door made of?
+CARCASEMATERIAL,0,1,Carcase Material,MEL-CHIP-18MM,0,0,"MEL-CHIP-15MM,MEL-CHIP-18MM,MFC18-ASH,MFC18-BEECH,MFC18-BLACK,MFC18-EBONY,MFC18-OAK,MFC18-RED,MFC18-TEAK,BLUE GLOSS 18MM,CHERRY GLOSS 18MM,GREEN GLOSS 18MM,IVORY GLOSS 18MM,RED GLOSS 18MM,WHITE GLOSS 18MM",Carcase material for a unit
+ENDMAT_R,0,1,End Material - Right,MEL-CHIP-18MM,0,0,"MEL-CHIP-15MM,MEL-CHIP-18MM,MFC18-BEECH,MFC18-EBONY,MFC18-OAK,MFC18-RED,MFC18-TEAK,MFC18-BLACK,MFC18-ASH,BLUE GLOSS 18MM,CHERRY GLOSS 18MM,GREEN GLOSS 18MM,IVORY GLOSS 18MM,RED GLOSS 18MM,WHITE GLOSS 18MM",Right side as viewed unit material
+ENDMAT_L,0,1,End Material - Left,MEL-CHIP-18MM,0,0,"MEL-CHIP-15MM,MEL-CHIP-18MM,MFC18-BEECH,MFC18-EBONY,MFC18-OAK,MFC18-RED,MFC18-TEAK,MFC18-BLACK,MFC18-ASH,BLUE GLOSS 18MM,CHERRY GLOSS 18MM,GREEN GLOSS 18MM,IVORY GLOSS 18MM,RED GLOSS 18MM,WHITE GLOSS 18MM",Left side as viewed unit material
+CABINETMATERIAL,0,1,Cabinet Material,MFC18-TEAK,0,0,"MFC18-EBONY,MFC18-TEAK,MFC18-ASH,MFC18-BEECH,MFC18-BLACK,MFC18-OAK,MFC18-RED",Wood grained cabinet materials
+BACKMATERIAL,0,1,Back Material,HARDBOARD-WHITE-4MM,1,0,"",Material for unit back panel
+DRESSERMAT,0,1,Dresser material,MFC18-OAK,0,0,"MFC18-BEECH,MFC18-OAK,MFC18-ASH,MFC18-BLACK,MFC18-EBONY,MFC18-RED,MFC18-TEAK",Materials for product DRESSER
+EDGING,0,3,Edging Material,,1,0,"",Edging material for a unit
+HANDLETYPE,0,2,Handle type,Z-DOUBLE,1,0,"Z-DOUBLE,Z-SINGLE",Handle type for standard unit
+DOORLOCK,1,0,Door lock required? (Y/N),1,0,0,"Y,N",Is a door lock required?
+HINGE,0,0,Hinge: Right or Left?,LEFT,0,0,"RIGHT,LEFT",Which side of a door are the hinges required?
+SHELFDEPTH,2,0,Depth of shelf,400.0,0,0,"200:500",Depth of shelf with a range between 200 and 500
+ROOMNUMBER,0,0,Room number,,1,20,"",Room number - answer is passed to information box 20
+WOODWOP,1,0,woodWOP MPR? (Y/N),0,0,0,"Y,N",Does the part use a woodWOP MPR file
+CUSTNAME,0,0,Customer name,,0,0,"",What is the customer name?
+PH,2,0,Plinth height,150.0,0,0,"",What is the height of a unit plinth?
+RH,2,0,Rail height,150.0,0,0,"",What is the height of a unit rail?
+DH,2,0,Drawer height,2000.0,0,0,"",What is the height of a unit drawer?
+DR,1,0,Is drawer required?,1,0,0,"Y,N",Is a drawer required for a unit?
+WDT,0,0,Wall unit door type,GLASS,0,0,"SOLID,GLASS",What door type is required for wall units?
+CDR,2,0,Corner door length,250.0,0,0,"",Door length for corner units
+FER,1,0,Finished end - Right: To floor? (Y/N),0,0,0,"Y,N",Does the right finished end  go to the floor?
+FEL,1,0,Finished end - Left: To floor? (Y/N),0,0,0,"Y,N",Does the left finished end  go to the floor?
+OH,2,0,Height of oven from floor,870.0,0,0,"600:900",How high the oven opening above the floor?
+BLCD,0,0,Blind corner door: Left or Right?,LEFT,0,0,"LEFT,RIGHT",On which side of a corner unit is a blind door required?
+VOID,2,0,Void distance,60.0,0,0,"",What is the void distance from the back of a unit?
+SHELF,1,0,Shelf required? (Y/N),1,0,0,"Y,N",Is a shelf required for a unit?

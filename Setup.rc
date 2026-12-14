@@ -1,0 +1,7 @@
+#define IDI_APPICON     101
+#define IDR_PAYLOAD_PAK 201
+#define RT_MANIFEST     24
+
+IDI_APPICON ICON "payload\\bin\\v12.ico"
+1 RT_MANIFEST "Setup.manifest"
+IDR_PAYLOAD_PAK RCDATA "payload.pak"

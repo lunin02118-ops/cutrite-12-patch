@@ -1,0 +1,5 @@
+LIBRARY helperL.dll
+
+EXPORTS
+_entry@4
+_peek@4

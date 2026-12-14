@@ -1,0 +1,30 @@
+VER,V12.01.1.0,2.02
+MC_FORMTAB_FORMULA,SHELFWIDTH,Shelf Width: Bases,=X-(2*T(@CARCASEMATERIAL@)),Allow for thickness of the sides for a shelf width
+MC_FORMTAB_FORMULA,HANDLE_TYPE,Double=1 or Single=0,=("@HANDLETYPE@"="Z-DOUBLE"),Double or single handles
+MC_FORMTAB_FORMULA,SHELF_QUANTITY,Number of Shelves,=IF(Y<600,2,IF(Y<1200,3,5)),Calculates the number of shelves based on unit height
+MC_FORMTAB_FORMULA,BACK_PANEL_HEIGHT,Height of back panel,=Y-T(@CARCASEMATERIAL@)-@PH@+8,Height of back panel dependent on the plinth height (variable @PH@)
+MC_FORMTAB_FORMULA,INTERNAL_WIDTH,Internal width,=X-(2*T(@CARCASEMATERIAL@)),Calculates the internal width of a product
+MC_FORMTAB_FORMULA,DOOR_HEIGHT,Door height (no drawer),=Y-2-@PH@,Height of door if there is no drawer in product BASE-SINGLE
+MC_FORMTAB_FORMULA,DOOR_HEIGHT_DRAWER,Door height (with drawer),=Y-4-@PH@-(Y-@PH@)/4,Height of door if there is a drawer in product BASE-SINGLE
+MC_FORMTAB_FORMULA,DOOR_HINGE_HOLE,Variable hinge holes,=IF((@DR@),Y-(T(@CARCASEMATERIAL@))-&DRAWER_HEIGHT&-65.5,Y-(T(@CARCASEMATERIAL@))-65.5),Position of hinge holes based on whether a drawer is required or not
+MC_FORMTAB_FORMULA,OVEN_DRAWER,Over drawer height,=(@OH@-@PH@-18)/3,Calculates the height of the part OVEN-DRAWER in product BASE-OVEN-HSE
+MC_FORMTAB_FORMULA,CABINET_DRAWER,Cabinet drawer height,=((Y-18-@PH@)/4),Calculates the height of the drawers in product BASE-CABINET
+MC_FORMTAB_FORMULA,DRESSER-DRAWER,Dresser drawer height,=(Y-T(@CARCASEMATERIAL@)-@PH@-8)/3,Calculates the height of the drawers in product DRESSER
+MC_FORMTAB_FORMULA,PDR,Unit price drawer,=CELL(BASE-DRW,@DOORMATERIAL@,STR((INT(X/100+1)*100))),User Defined Table BASE-DRW used to calculate price
+MC_FORMTAB_FORMULA,PNDR,Unit price no drawer,=CELL(BASE-NODRW,@DOORMATERIAL@,STR((INT(X/100+1)*100))),User Defined Table BASE-NODRW used to calculate price
+MC_FORMTAB_FORMULA,DRAWER_HEIGHT,Drawer height,=(Y-@PH@)/4,Used in product BASE-SINK to calculate both drawer and door height
+MC_FORMTAB_FORMULA,BERW,Base end right width,=IF((@FER@=0),Y-@PH@,Y),Calculates the width of part BASE-END-RIGHT dependent on whether it is a finished end or not
+MC_FORMTAB_FORMULA,BELW,Base end left width,=IF((@FEL@=0),Y-@PH@,Y),Calculates the width of part BASE-END-LEFT dependent on whether it is a finished end or not
+MC_FORMTAB_FORMULA,BERDP,Base end right drill hole position,=IF((@FER@=0),T(@CARCASEMATERIAL@)/2,@PH@+(T(@CARCASEMATERIAL@)/2)),Calculation of drill hole position dependent on whether the right finished end is to the floor or not
+MC_FORMTAB_FORMULA,BELDP,Base end left drill hole position,=IF((@FEL@=0),T(@CARCASEMATERIAL@)/2,@PH@+(T(@CARCASEMATERIAL@)/2)),Calculation of drill hole position dependent on whether the left finished end is to the floor or not
+MC_FORMTAB_FORMULA,BCTR,Base Cabinet top rail,=Y-T(@CARCASEMATERIAL@)/2,Position of drill holes for top rails
+MC_FORMTAB_FORMULA,BCDDR,Distance between drawer runners - Right,=(&BCTR&-(&BERDP&-2))/4,Used in the product BASE-DRAWER - part DRAWER-BASE-END-RIGHT
+MC_FORMTAB_FORMULA,BCDDL,Distance between drawer runners - Left,=(&BCTR&-(&BELDP&-2))/4,Used in the product BASE-DRAWER - part DRAWER-BASE-END-LEFT
+MC_FORMTAB_FORMULA,CDRDP,Base Cabinet lower rail position - Right,=IF((@FER@=0),(Y-18)/4,((Y-18-@PH@)/4)),Position of drill holes for lower rail in product BASE-CABINET - part BASE-CABINET-END-RIGHT
+MC_FORMTAB_FORMULA,CDLDP,Base Cabinet lower rail position - Left,=IF((@FEL@=0),(Y-18)/4,((Y-18-@PH@)/4)),Position of drill holes for lower rail in product BASE-CABINET - part BASE-CABINET-END-LEFT
+MC_FORMTAB_FORMULA,OBMRR,Oven Base middle rail - Right,=IF((@FER@=1),@OH@-(T(@CARCASEMATERIAL@)/2),@OH@-@PH@-(T(@CARCASEMATERIAL@)/2)),Position of drill holes for middle rail in product BASE-OVEN-HSE - part OVEN-BASE-RIGHT
+MC_FORMTAB_FORMULA,OBMRL,Oven Base middle rail - Left,=IF((@FEL@=1),@OH@-(T(@CARCASEMATERIAL@)/2),@OH@-@PH@-(T(@CARCASEMATERIAL@)/2)),Position of drill holes for middle rail in product BASE-OVEN-HSE - part OVEN-BASE-LEFT
+MC_FORMTAB_FORMULA,OBDDR,Oven Base runners - Right,=(&OBMRR&-(&BERDP&-2))/3,Position of drill holes for drawer runners in product BASE-OVEN-HSE - part OVEN-BASE-RIGHT
+MC_FORMTAB_FORMULA,OBDDL,Oven Base runners - Left,=(&OBMRL&-(&BELDP&-2))/3,Position of drill holes for drawer runners in product BASE-OVEN-HSE - part OVEN-BASE-LEFT
+MC_FORMTAB_FORMULA,OBDRB,Oven Base drawer back height,=@OH@-T(@CARCASEMATERIAL@)-(T(@CARCASEMATERIAL@)/2)-@PH@+8,Calculates the height of the back panel for the drawer section in product BASE-OVEN-HSE
+MC_FORMTAB_FORMULA,OBCB,Oven Base cupboard back,=Y-@OH@-612-(T(@CARCASEMATERIAL@)-8),Calculates the height of the back panel for the cupboard section in product BASE-OVEN-HSE

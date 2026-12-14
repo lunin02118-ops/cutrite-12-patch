@@ -1,0 +1,110 @@
+VER,V10.03.6.0,2.00
+FIXEDINFOBOX01,"Поз.                          ",5,003,1
+FIXEDINFOBOX02,"Наименование                  ",50,004,0
+FIXEDINFOBOX03,"Материал                      ",25,005,0
+FIXEDINFOBOX04,"Длина                         ",9,008,1
+FIXEDINFOBOX05,"Ширина                        ",9,009,1
+FIXEDINFOBOX06,"Кол-во                        ",5,023,1
+FIXEDINFOBOX07,"Плюс                          ",5,024,1
+FIXEDINFOBOX08,"Минус                         ",5,025,1
+FIXEDINFOBOX09,"Текстура                      ",1,056,0
+FIXEDINFOBOX10,"Код кромок                    ",4,041,0
+INFOBOX01,"Изделие                       ",25,001,0
+INFOBOX02,"Заказ                         ",15,001,0
+INFOBOX03,"Позиция                       ",15,001,0
+INFOBOX04,"Артикул                       ",10,001,0
+INFOBOX05,"Кромка L1 (перед)             ",50,026,0
+INFOBOX06,"Кромка L2 (зад)               ",50,027,0
+INFOBOX07,"Кромка W1 (лево)              ",50,028,0
+INFOBOX08,"Кромка W2 (право)             ",50,029,0
+INFOBOX09,"Схема кромок                  ",15,034,0
+INFOBOX10,"Покрытие лицо                 ",25,001,0
+INFOBOX11,"Покрытие тыл                  ",25,001,0
+INFOBOX12,"Barcode                       ",25,001,0
+INFOBOX13,"Обработка                     ",25,001,0
+INFOBOX14,"Участок                       ",25,001,0
+INFOBOX15,"ЧПУ (.mpr)                    ",50,001,0
+INFOBOX16,"Чистовой размер               ",21,010,0
+INFOBOX17,"2-й размер раскроя            ",21,013,0
+INFOBOX18,"Схема мастер-детали           ",200,058,0
+INFOBOX19,"                              ",0,002,0
+INFOBOX20,"                              ",0,002,0
+INFOBOX21,"Etikett-Zuordnung             ",0,001,0
+INFOBOX22,"Etikett-Vorlage               ",0,001,0
+INFOBOX23,"                              ",0,002,0
+INFOBOX24,"                              ",0,002,0
+INFOBOX25,"                              ",0,002,0
+INFOBOX26,"                              ",0,002,0
+INFOBOX27,"                              ",0,002,0
+INFOBOX28,"                              ",0,002,0
+INFOBOX29,"                              ",0,002,0
+INFOBOX30,"                              ",0,002,0
+INFOBOX31,"                              ",0,002,0
+INFOBOX32,"                              ",0,002,0
+INFOBOX33,"                              ",0,002,0
+INFOBOX34,"                              ",0,002,0
+INFOBOX35,"                              ",0,002,0
+INFOBOX36,"                              ",0,002,0
+INFOBOX37,"                              ",0,002,0
+INFOBOX38,"                              ",0,002,0
+INFOBOX39,"                              ",0,002,0
+INFOBOX40,"                              ",0,002,0
+INFOBOX41,"                              ",0,002,0
+INFOBOX42,"                              ",0,002,0
+INFOBOX43,"                              ",0,002,0
+INFOBOX44,"                              ",0,002,0
+INFOBOX45,"                              ",0,002,0
+INFOBOX46,"                              ",0,002,0
+INFOBOX47,"                              ",0,002,0
+INFOBOX48,"                              ",0,002,0
+INFOBOX49,"                              ",0,002,0
+INFOBOX50,"                              ",0,002,0
+INFOBOX51,"                              ",0,002,0
+INFOBOX52,"                              ",0,002,0
+INFOBOX53,"                              ",0,002,0
+INFOBOX54,"                              ",0,002,0
+INFOBOX55,"                              ",0,002,0
+INFOBOX56,"                              ",0,002,0
+INFOBOX57,"                              ",0,002,0
+INFOBOX58,"                              ",0,002,0
+INFOBOX59,"                              ",0,002,0
+INFOBOX60,"                              ",0,002,0
+INFOBOX61,"                              ",0,002,0
+INFOBOX62,"                              ",0,002,0
+INFOBOX63,"                              ",0,002,0
+INFOBOX64,"                              ",0,002,0
+INFOBOX65,"                              ",0,002,0
+INFOBOX66,"                              ",0,002,0
+INFOBOX67,"                              ",0,002,0
+INFOBOX68,"                              ",0,002,0
+INFOBOX69,"                              ",0,002,0
+INFOBOX70,"                              ",0,002,0
+INFOBOX71,"                              ",0,002,0
+INFOBOX72,"                              ",0,002,0
+INFOBOX73,"                              ",0,002,0
+INFOBOX74,"                              ",0,002,0
+INFOBOX75,"                              ",0,002,0
+INFOBOX76,"                              ",0,002,0
+INFOBOX77,"                              ",0,002,0
+INFOBOX78,"                              ",0,002,0
+INFOBOX79,"                              ",0,002,0
+INFOBOX80,"                              ",0,002,0
+INFOBOX81,"                              ",0,002,0
+INFOBOX82,"                              ",0,002,0
+INFOBOX83,"                              ",0,002,0
+INFOBOX84,"                              ",0,002,0
+INFOBOX85,"                              ",0,002,0
+INFOBOX86,"                              ",0,002,0
+INFOBOX87,"                              ",0,002,0
+INFOBOX88,"                              ",0,002,0
+INFOBOX89,"                              ",0,002,0
+INFOBOX90,"                              ",0,002,0
+INFOBOX91,"                              ",0,002,0
+INFOBOX92,"                              ",0,002,0
+INFOBOX93,"                              ",0,002,0
+INFOBOX94,"                              ",0,002,0
+INFOBOX95,"                              ",0,002,0
+INFOBOX96,"                              ",0,002,0
+INFOBOX97,"                              ",0,002,0
+INFOBOX98,"                              ",0,002,0
+INFOBOX99,"                              ",0,002,0
